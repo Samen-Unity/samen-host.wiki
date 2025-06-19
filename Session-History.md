@@ -12,7 +12,7 @@ session.GetInitialSceneData();
 Any changes made during the session are saved as individual history objects.  
 ```csharp
 Session session = ...;
-List<History> history = session.GetHistory();  
+List<History> history = session.GetAllHistory();  
 ```
 
 **You can see a 'History' as a 'Change'**  
